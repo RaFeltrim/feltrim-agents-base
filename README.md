@@ -11,7 +11,7 @@ unlocks. 4 modos de ativacao com token economy explicita. Markdown puro.
 Vendor-neutral.
 
 [![Status](https://img.shields.io/badge/status-v0.1.0_MVP-blue)](CHANGELOG.md)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/badge/license-see_LICENSE-lightgrey)](LICENSE)
 [![Vendor neutral](https://img.shields.io/badge/LLM-vendor%20neutral-green)](docs/COMPARISON.md)
 [![CI](https://github.com/RaFeltrim/feltrim-agents-base/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 [![Sanitized](https://img.shields.io/badge/public_repo-sanitized-success)](governance/SECURITY_AND_PRIVACY.md)
@@ -186,7 +186,7 @@ feltrim-agents-base/
 |
 |-- README.md                  <- voce esta aqui
 |-- CLAUDE.md / AGENTS.md      <- boot sequence (Claude Code / outras CLIs)
-|-- LICENSE                    <- MIT
+|-- LICENSE                    <- proprietaria provisoria
 |-- CONTRIBUTING.md            <- como contribuir
 |-- CODE_OF_CONDUCT.md         <- Contributor Covenant 2.1
 |-- SECURITY.md                <- como reportar leak / vulnerabilidade
@@ -271,7 +271,8 @@ Manifesto fundador em
 
 ## Licenca
 
-MIT - ver [`LICENSE`](LICENSE).
+Proprietaria provisoria - ver [`LICENSE`](LICENSE). Decisao de licenca
+final pendente, ver [`DECISIONS_PENDING.md`](DECISIONS_PENDING.md).
 
 ---
 
