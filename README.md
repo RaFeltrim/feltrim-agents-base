@@ -27,6 +27,17 @@ Vendor-neutral.
 
 ---
 
+## Boilerplate publico vs. produto
+
+Este repositorio e o **boilerplate publico** do Feltrim Agents: a
+estrutura generica e reutilizavel (personas, protocolos, governanca e
+packs opt-in) publicada para estudo e adaptacao.
+
+Ele nao e, por si so, o produto nem a consolidacao privada do Feltrim.
+Implementacoes especificas, packs de cliente, credenciais e material
+interno ou contratual ficam fora daqui, em repositorios privados.
+O uso deste boilerplate segue os termos da [`LICENSE`](LICENSE).
+
 ## Por que existe
 
 Frameworks multi-agente atuais resolvem orquestracao tecnica
