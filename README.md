@@ -11,7 +11,7 @@ unlocks. 4 modos de ativacao com token economy explicita. Markdown puro.
 Vendor-neutral.
 
 [![Status](https://img.shields.io/badge/status-v0.1.0_MVP-blue)](CHANGELOG.md)
-[![License](https://img.shields.io/badge/license-see_LICENSE-lightgrey)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Vendor neutral](https://img.shields.io/badge/LLM-vendor%20neutral-green)](docs/COMPARISON.md)
 [![CI](https://github.com/RaFeltrim/feltrim-agents-base/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 [![Sanitized](https://img.shields.io/badge/public_repo-sanitized-success)](governance/SECURITY_AND_PRIVACY.md)
@@ -26,6 +26,17 @@ Vendor-neutral.
 </div>
 
 ---
+
+## Boilerplate publico vs. produto
+
+Este repositorio e o **boilerplate publico** do Feltrim Agents: a
+estrutura generica e reutilizavel (personas, protocolos, governanca e
+packs opt-in) publicada para estudo e adaptacao.
+
+Ele nao e, por si so, o produto nem a consolidacao privada do Feltrim.
+Implementacoes especificas, packs de cliente, credenciais e material
+interno ou contratual ficam fora daqui, em repositorios privados.
+O uso deste boilerplate segue os termos da [`LICENSE`](LICENSE).
 
 ## Por que existe
 
@@ -175,7 +186,7 @@ feltrim-agents-base/
 |
 |-- README.md                  <- voce esta aqui
 |-- CLAUDE.md / AGENTS.md      <- boot sequence (Claude Code / outras CLIs)
-|-- LICENSE                    <- proprietaria provisoria
+|-- LICENSE                    <- MIT
 |-- CONTRIBUTING.md            <- como contribuir
 |-- CODE_OF_CONDUCT.md         <- Contributor Covenant 2.1
 |-- SECURITY.md                <- como reportar leak / vulnerabilidade
@@ -260,8 +271,7 @@ Manifesto fundador em
 
 ## Licenca
 
-Proprietaria provisoria - ver [`LICENSE`](LICENSE). Decisao de licenca
-final pendente, ver [`DECISIONS_PENDING.md`](DECISIONS_PENDING.md).
+MIT - ver [`LICENSE`](LICENSE).
 
 ---
 
